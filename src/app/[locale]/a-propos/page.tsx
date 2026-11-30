@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import { getTranslations, setRequestLocale } from "next-intl/server";
-import Image from "next/image";
 import { Link } from "@/i18n/navigation";
 import { ScrollStory } from "@/components/scroll-story";
 
@@ -26,6 +25,7 @@ export default async function AboutPage({ params }: Props) {
   const values = t.raw("values") as string[];
   const zones = t.raw("zones") as string[];
   const methodSteps = t.raw("methodSteps") as { title: string; text: string }[];
+  const trainings = t.raw("trainings") as { title: string; period: string }[];
   const tStory = await getTranslations({ locale, namespace: "ScrollStories" });
   const storySteps = [
     { text: t("story"), title: tStory("about.originTitle") },
@@ -43,14 +43,6 @@ export default async function AboutPage({ params }: Props) {
 
       <section className="founder-block">
         <div className="founder-card">
-          <Image
-            alt={t("founderPhotoAlt")}
-            className="founder-photo"
-            fill
-            priority
-            sizes="(max-width: 860px) 100vw, 40vw"
-            src="/armel-bougma.png"
-          />
           <div className="founder-card-content">
             <p className="eyebrow">{t("founderLabel")}</p>
             <p className="founder-name">{t("founderName")}</p>
@@ -91,10 +83,17 @@ export default async function AboutPage({ params }: Props) {
         </ol>
       </section>
 
-      <section aria-labelledby="certifications-title" className="info-card placeholder-card">
+      <section aria-labelledby="certifications-title" className="info-card certifications-card">
         <h2 id="certifications-title">{t("certificationsTitle")}</h2>
         <p>{t("certificationsText")}</p>
-        <p className="placeholder">[À COMPLÉTER]</p>
+        <ul className="training-list">
+          {trainings.map((training) => (
+            <li key={training.title}>
+              <span className="training-title">{training.title}</span>
+              <span className="training-period">{training.period}</span>
+            </li>
+          ))}
+        </ul>
       </section>
 
       <section className="cta-band" aria-label={t("ctaLabel")}>

@@ -143,8 +143,7 @@
     "intro": "I design useful, maintainable digital solutions that fit my clients’ environment.",
     "founderLabel": "Founder",
     "founderName": "Armel BOUGMA",
-    "founderPhotoAlt": "Portrait of Armel BOUGMA, founder of Taloom",
-    "founderRole": "Lead developer and project manager · Lille & Abidjan",
+    "founderRole": "ingénieur logiciel | Développeur fullstack",
     "storyTitle": "Why Taloom",
     "story": "In Lille and Abidjan, I support small businesses, startups, schools and non-profits that need a serious contact able to scope, build and support a digital project without unnecessary jargon.",
     "storySecond": "Work always starts from the real need: understand the business, write the scope, choose a proportionate architecture and deliver something useful. Everything else — technology, tools, method — serves that outcome.",
@@ -182,7 +181,17 @@
       }
     ],
     "certificationsTitle": "Certifications and training",
-    "certificationsText": "This section will only publish verifiable certifications. None will be shown until it has been provided and checked.",
+    "certificationsText": "This section will only publish verifiable certifications. Any certification will be shown only once it has been provided and checked.",
+    "trainings": [
+      {
+        "title": "Master Manager de Projets Logiciel, Mobile & IoT (diplômé) - Junia Ingénieurs",
+        "period": "2024 – 2026"
+      },
+      {
+        "title": "Bachelor 3 - Transition Digitale - Junia Ingénieurs",
+        "period": "2023 – 2024"
+      }
+    ],
     "ctaLabel": "Contact",
     "cta": "Let’s talk about your project.",
     "contactCta": "Talk about my project",

@@ -143,8 +143,7 @@
     "intro": "Je conçois des solutions numériques utiles, maintenables et adaptées à l’environnement de mes clients.",
     "founderLabel": "Fondateur",
     "founderName": "Armel BOUGMA",
-    "founderPhotoAlt": "Portrait d’Armel BOUGMA, fondateur de Taloom",
-    "founderRole": "Lead developer et chef de projet · Lille & Abidjan",
+    "founderRole": "ingénieur logiciel | Développeur fullstack",
     "storyTitle": "Pourquoi Taloom",
     "story": "À Lille et Abidjan, je soutiens les TPE/PME, start-ups, écoles et associations qui ont besoin d’un interlocuteur sérieux, capable de cadrer, construire et accompagner un projet numérique sans jargon inutile.",
     "storySecond": "Le travail part toujours du besoin réel : comprendre le métier, écrire le périmètre, choisir une architecture proportionnée et livrer quelque chose qui sert. Le reste — la technique, les outils, la méthode — est au service de ce résultat.",
@@ -182,7 +181,17 @@
       }
     ],
     "certificationsTitle": "Certifications et formations",
-    "certificationsText": "Cette section ne publiera que des certifications vérifiables. Aucune ne sera affichée tant qu’elle n’aura pas été fournie et contrôlée.",
+    "certificationsText": "Cette section ne publiera que des certifications vérifiables. Toute certification ne sera affichée qu’après avoir été fournie et contrôlée.",
+    "trainings": [
+      {
+        "title": "Master Manager de Projets Logiciel, Mobile & IoT (diplômé) - Junia Ingénieurs",
+        "period": "2024 – 2026"
+      },
+      {
+        "title": "Bachelor 3 - Transition Digitale - Junia Ingénieurs",
+        "period": "2023 – 2024"
+      }
+    ],
     "ctaLabel": "Contact",
     "cta": "Parlons de votre projet.",
     "contactCta": "Parler de mon projet",
